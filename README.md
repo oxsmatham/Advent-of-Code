@@ -6,4 +6,5 @@ I am trying to do everything in bash this year in order to get better at it. (20
 
 Feel free to have a look :)
 
+## Puzzle input here
 -> adventofcode.com

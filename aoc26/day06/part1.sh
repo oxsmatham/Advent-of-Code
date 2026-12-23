@@ -40,10 +40,6 @@ for neighbour in "${!neighbours[@]}"; do
 	esac
 done
 
-#declare -p corners
-#declare -p edges
-#declare -p middles
-
 corner="${corners[0]}"
 
 declare -a grid=("$corner,")
@@ -90,8 +86,6 @@ is_in_array() {
 
 n="${#edges[@]}"
 n=$((n / 4 + 2))
-
-#declare -p corners
 
 for ((i=0; i<n-2; i++)); do
 	for edge in "${edges[@]}"; do
